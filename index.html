@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Información de la página -->
+    <meta name="author" content="Martin Motilla Ayuso">
+    <meta name="description" content="Misión Navidad: ayuda a Papá Noel a recoger regalos.">
+
+    <title>Misión Navidad | Juego navideño</title>
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+
+<body>
+
+    <!-- Decoración de nieve del fondo -->
+    <div class="nieve" aria-hidden="true">
+        <span>❄</span>
+        <span>❅</span>
+        <span>❄</span>
+        <span>❅</span>
+        <span>❄</span>
+        <span>❅</span>
+        <span>❄</span>
+        <span>❅</span>
+    </div>
+
+    <!-- Cabecera del juego -->
+    <header class="cabecera">
+        <h1>🎄 Misión Navidad 🎄</h1>
+        <p>¡Ayuda a Papá Noel a salvar la Navidad!</p>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="contenedor">
+
+        <!-- Pantalla de bienvenida -->
+        <section id="pantalla-inicio" class="pantalla">
+            <h2>🎅 ¡La misión comienza!</h2>
+
+            <p>
+                Los regalos están cayendo del cielo.
+                Ayuda a Papá Noel a recogerlos antes de que
+                termine el tiempo.
+            </p>
+
+            <p class="instrucciones">
+                🎁 Regalo normal: +10 puntos<br>
+                ⭐ Regalo dorado: +30 puntos<br>
+                💣 Bomba: -15 puntos
+            </p>
+
+            <button id="btn-iniciar" class="boton">
+                ¡Comenzar misión!
+            </button>
+        </section>
+
+        <!-- Zona de juego -->
+        <section id="pantalla-juego" class="pantalla" hidden>
+
+            <!-- Marcador -->
+            <div class="marcador">
+                <article class="dato">
+                    <span>🏆 Puntos</span>
+                    <strong id="puntuacion">0</strong>
+                </article>
+
+                <article class="dato">
+                    <span>⏱️ Tiempo</span>
+                    <strong id="tiempo">60</strong>
+                </article>
+            </div>
+
+            <!-- Área donde aparecerán los regalos -->
+            <div id="zona-juego" aria-label="Zona para atrapar regalos">
+            </div>
+
+        </section>
+
+        <!-- Pantalla de resultados -->
+        <section id="pantalla-final" class="pantalla" hidden>
+            <h2>🎉 ¡Misión terminada!</h2>
+
+            <p>Tu puntuación final es:</p>
+
+            <strong id="resultado">0</strong>
+
+            <p id="mensaje-final"></p>
+
+            <button id="btn-reiniciar" class="boton">
+                Volver a jugar
+            </button>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>🎄 Misión Navidad · 1.º DAM</p>
+        <p>Desarrollado con HTML5, CSS3 y JavaScript</p>
+    </footer>
+
+    <!-- JavaScript externo -->
+    <script src="JS/juego.js"></script>
+
+</body>
+</html>
