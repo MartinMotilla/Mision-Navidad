@@ -105,7 +105,7 @@ function crearObjeto() {
     // Creamos un elemento HTML
     const elemento = document.createElement("span");
 
-    elemento.classList.add("regalo");
+    elemento.classList.add("regalo", objetoElegido.clase);
 
     elemento.textContent = objetoElegido.simbolo;
 

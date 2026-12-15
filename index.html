@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -12,7 +11,7 @@
     <meta name="description" content="Misión Navidad: ayuda a Papá Noel a recoger regalos.">
 
     <title>Misión Navidad | Juego navideño</title>
-
+    
     <!-- Hoja de estilos externa -->
     <link rel="stylesheet" href="CSS/estilos.css">
 </head>
@@ -56,7 +55,7 @@
                 💣 Bomba: -15 puntos
             </p>
 
-            <button id="btn-iniciar" class="boton">
+            <button type="button" id="btn-iniciar" class="boton">
                 ¡Comenzar misión!
             </button>
         </section>
@@ -68,17 +67,17 @@
             <div class="marcador">
                 <article class="dato">
                     <span>🏆 Puntos</span>
-                    <strong id="puntuacion">0</strong>
+                    <strong id="puntuacion" aria-live="polite">0</strong>
                 </article>
 
                 <article class="dato">
                     <span>⏱️ Tiempo</span>
-                    <strong id="tiempo">60</strong>
+                    <strong id="tiempo" aria-live="polite">60</strong>
                 </article>
             </div>
 
             <!-- Área donde aparecerán los regalos -->
-            <div id="zona-juego" aria-label="Zona para atrapar regalos">
+            <div id="zona-juego" role="group" aria-label="Zona para atrapar regalos">
             </div>
 
         </section>
@@ -93,7 +92,7 @@
 
             <p id="mensaje-final"></p>
 
-            <button id="btn-reiniciar" class="boton">
+            <button type="button" id="btn-reiniciar" class="boton">
                 Volver a jugar
             </button>
         </section>

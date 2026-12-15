@@ -13,7 +13,7 @@
 | Ciclo        | Desarrollo de Aplicaciones Multiplataforma |
 | Tecnologías | HTML5, CSS3 y JavaScript                   |
 | Tipo         | Videojuego web                             |
-| Estado       | En desarrollo                              |
+| Estado       | Finalizado                         |
 
 ## 🎅 Descripción
 

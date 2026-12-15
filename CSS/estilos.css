@@ -159,11 +159,21 @@ body {
     cursor: pointer;
     user-select: none;
     transition: transform 0.2s ease;
-    animation: aparecer 0.4s ease;
+    animation: aparecer 0.4s ease,
+                      flotar 2s ease-in-out infinite;
 }
 
 .regalo:hover {
     transform: scale(1.3);
+}
+
+/* Diferentes tipos de objetos */
+.regalo.dorado {
+    filter: drop-shadow(0 0 8px var(--dorado));
+}
+
+.regalo.bomba {
+    filter: drop-shadow(0 0 8px var(--rojo));
 }
 
 /* Resultado final */
@@ -314,10 +324,3 @@ footer {
         translate: 0 0;
     }
 }
-
-/* Efecto de movimiento en los regalos */
-.regalo {
-    animation: aparecer 0.4s ease,
-               flotar 2s ease-in-out infinite;
-}
-
